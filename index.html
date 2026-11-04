@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Austine Omondi Otieno | Software Engineer &amp; Web Developer</title>
+<meta name="description" content="Personal portfolio of Austine Omondi Otieno, a Software Engineering student and Web Developer specializing in modern, responsive and user-friendly digital experiences.">
+<meta name="keywords" content="Austine Omondi Otieno, web developer, software engineering student, Kenya, React, freelance developer">
+<meta property="og:title" content="Austine Omondi Otieno | Software Engineer & Web Developer">
+<meta property="og:description" content="Software Engineering student and Web Developer building modern, responsive websites.">
+<meta property="og:type" content="website">
+<style>
+:root{--bg:#f4f7fc;--bg2:#e8eef8;--card:#fff;--line:#c9d5ea;--tx:#0d1b33;--mut:#4a5b78;--ac:#1d6bff;--acx:#fff;--glass:rgba(255,255,255,.75);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){}
+:root{--bg:#060d1f;--bg2:#0a1530;--card:rgba(20,36,74,.55);--line:#1f3466;--tx:#eaf1ff;--mut:#9fb3d9;--ac:#3b8bff;--acx:#fff;--glass:rgba(8,18,44,.8)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+h1,h2,h3{line-height:1.15;margin:0}
+h2{font-size:clamp(1.6rem,4vw,2.3rem);margin-bottom:.4rem}
+a{color:inherit}
+:focus-visible{outline:3px solid #7fb2ff;outline-offset:3px;border-radius:6px}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:80px 0}
+section:nth-of-type(even){background:var(--bg2)}
+.lead{color:var(--mut);max-width:62ch;margin:0 0 32px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:var(--ac)}
+.card h3{font-size:1.05rem;margin-bottom:6px}
+.card p{margin:0;color:var(--mut);font-size:.95rem}
+.badge{display:inline-block;padding:4px 12px;margin:0 6px 8px 0;border:1px solid var(--line);border-radius:99px;background:var(--card);font-size:.9rem}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;border:1px solid var(--ac);background:var(--ac);color:var(--acx);font-weight:600;text-decoration:none;cursor:pointer;font-size:1rem;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--tx)}
+.btn.sm{padding:6px 14px;font-size:.88rem}
+.btn[aria-disabled=true]{opacity:.55;cursor:not-allowed}
+/* nav */
+header{position:sticky;top:0;z-index:50;background:var(--glass);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;letter-spacing:.02em;text-decoration:none;font-size:.95rem}
+.logo span{color:var(--ac)}
+.links{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+.links a{display:block;padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--mut);font-size:.95rem}
+.links a:hover{color:var(--tx);background:var(--card)}
+#burger{display:none;background:none;border:1px solid var(--line);color:var(--tx);border-radius:8px;padding:8px 12px;font-size:1rem;cursor:pointer}
+@media(max-width:860px){#burger{display:block}.links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 20px}.links.open{display:flex}}
+/* hero */
+#home{padding:72px 0 88px;background:radial-gradient(900px 400px at 85% -10%,rgba(59,139,255,.25),transparent),linear-gradient(rgba(59,139,255,.05) 1px,transparent 1px) 0 0/40px 40px,var(--bg)}
+.hero{display:grid;gap:40px;grid-template-columns:1.1fr .9fr;align-items:center}
+@media(max-width:860px){.hero{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(2.2rem,6vw,3.6rem);letter-spacing:-.02em}
+.role{color:var(--ac);font-size:1.3rem;font-weight:600;margin:10px 0 16px}
+.intro{color:var(--mut);max-width:58ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0}
+.social{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.social a{display:block;padding:6px 14px;border:1px solid var(--line);border-radius:99px;text-decoration:none;font-size:.9rem;background:var(--card)}
+.social a:hover{border-color:var(--ac);color:var(--ac)}
+.term{background:#050a18;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 20px 60px rgba(29,107,255,.2)}
+.term .bar{display:flex;gap:6px;padding:10px 14px;border-bottom:1px solid var(--line)}
+.term .bar i{width:10px;height:10px;border-radius:50%;background:#2a4275}
+.term pre{margin:0;padding:18px;font-size:.88rem;line-height:1.7;overflow-x:auto;color:#cfe0ff}
+.k{color:#6fa8ff}.s{color:#7fe0b0}.c{color:#6b7fa8}
+.cur{display:inline-block;width:8px;height:1em;background:var(--ac);vertical-align:-2px;animation:bl 1s steps(2) infinite}
+@keyframes bl{50%{opacity:0}}
+.fade{animation:up .7s ease both}
+@keyframes up{from{opacity:0;transform:translateY(16px)}}
+/* timeline */
+.tl{border-left:2px solid var(--line);margin-left:8px;padding-left:24px}
+.tl .card{margin-bottom:16px;position:relative}
+.tl .card::before{content:"";position:absolute;left:-33px;top:26px;width:12px;height:12px;border-radius:50%;background:var(--ac)}
+.pimg{height:130px;border-radius:10px;background:linear-gradient(135deg,#12306e,#0a1a3e);display:grid;place-items:center;color:var(--mut);font-size:.85rem;margin-bottom:12px;overflow:hidden}
+.pimg img{width:100%;height:100%;object-fit:cover}
+.tags{margin:10px 0}
+.tags span{font-size:.8rem;color:var(--ac);margin-right:10px}
+.acts{display:flex;gap:8px;flex-wrap:wrap}
+/* contact */
+.cgrid{display:grid;gap:32px;grid-template-columns:1fr 1.2fr}
+@media(max-width:860px){.cgrid{grid-template-columns:1fr}}
+label{display:block;font-weight:600;margin:0 0 6px;font-size:.92rem}
+input,textarea{width:100%;padding:12px;margin-bottom:16px;background:var(--bg);color:var(--tx);border:1px solid var(--line);border-radius:10px;font:inherit}
+textarea{min-height:130px;resize:vertical}
+.note{color:var(--mut);font-size:.85rem}
+#status{margin-top:12px;color:var(--mut);min-height:1.5em}
+footer{border-top:1px solid var(--line);padding:40px 0 100px;background:var(--bg2)}
+footer p{color:var(--mut);margin:6px 0}
+.flinks{display:flex;flex-wrap:wrap;gap:14px;list-style:none;padding:0;margin:16px 0}
+.flinks a{color:var(--mut);text-decoration:none}.flinks a:hover{color:var(--tx)}
+/* whatsapp */
+.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:60;width:54px;height:54px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.4);transition:transform .2s}
+.wa:hover{transform:scale(1.08)}
+.wa svg{width:28px;height:28px;fill:#fff}
+.wa::after{content:attr(data-tip);position:absolute;right:64px;white-space:nowrap;background:var(--bg2);color:var(--tx);border:1px solid var(--line);padding:6px 10px;border-radius:8px;font-size:.82rem;opacity:0;pointer-events:none;transition:opacity .2s}
+.wa:hover::after,.wa:focus-visible::after{opacity:1}
+@media(max-width:600px){.wa::after{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav aria-label="Main">
+<a class="logo" href="#home">AUSTINE <span>SOFTWARE ENGINEER</span></a>
+<button id="burger" aria-expanded="false" aria-controls="links" aria-label="Toggle menu">Menu</button>
+<ul class="links" id="links">
+<li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#services">Services</a></li><li><a href="#projects">Projects</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li>
+</ul></nav></div></header>
+
+<main>
+<section id="home"><div class="wrap hero">
+<div class="fade">
+<h1>AUSTINE<br>SOFTWARE ENGINEER</h1>
+<p class="role">Web Developer</p>
+<p class="intro">Hi, I'm Austine Omondi Otieno, a passionate Software Engineering student and web developer dedicated to creating modern, responsive, and user-friendly websites. I enjoy turning ideas into functional digital experiences using HTML, CSS, and JavaScript. I'm continuously learning, improving my coding skills, and exploring new technologies to grow as a professional software engineer. My goal is to build impactful projects and collaborate with people to bring creative ideas to life.</p>
+<div class="cta">
+<a class="btn" href="#projects">View My Projects</a>
+<a class="btn ghost" href="#contact">Contact Me</a>
+<a class="btn ghost" id="cv" href="#contact" aria-disabled="true" title="Set CV_URL in the script to enable">Download CV</a>
+</div>
+<ul class="social" data-social></ul>
+</div>
+<div class="term mono fade" style="animation-delay:.15s" aria-hidden="true">
+<div class="bar"><i></i><i></i><i></i></div>
+<pre><span class="c">// austine.js</span>
+<span class="k">const</span> developer = {
+  name: <span class="s">"Austine Omondi Otieno"</span>,
+  studying: <span class="s">"Software Engineering"</span>,
+  university: <span class="s">"Kirinyaga University"</span>,
+  stack: [<span class="s">"HTML"</span>, <span class="s">"CSS"</span>, <span class="s">"JavaScript"</span>,
+          <span class="s">"React"</span>, <span class="s">"Node.js"</span>],
+  building: [<span class="s">"WhatsApp bots"</span>,
+             <span class="s">"E-commerce sites"</span>],
+  openToFreelance: <span class="k">true</span>
+};<span class="cur"></span></pre>
+</div>
+</div></section>
+
+<section id="about"><div class="wrap">
+<h2>About Me</h2>
+<p class="lead">I'm a dedicated Software Engineering student and web developer who enjoys building modern digital experiences. I'm currently studying Software Engineering at Kirinyaga University and improving my development skills with every project I build.</p>
+<div class="card" style="max-width:640px"><h3>Currently Building</h3>
+<p>I am currently developing automated WhatsApp robots and e-commerce websites while expanding my full-stack development skills.</p>
+<div class="tags" style="margin-top:14px"><span>WhatsApp automation</span><span>E-commerce</span><span>Full-stack</span></div></div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<h2>Skills</h2>
+<p class="lead">Technologies I work with and keep developing.</p>
+<div class="grid" id="skillGrid"></div>
+<h3 style="margin:48px 0 8px">My Strengths</h3>
+<p class="lead">I am a dedicated and adaptable software engineering student with a passion for web development and technology. I have strong problem-solving skills, a willingness to learn, and the ability to work independently or as part of a team. I enjoy taking on new challenges, improving my skills, and creating innovative digital solutions that make a difference.</p>
+<div id="strengths"></div>
+</div></section>
+
+<section id="services"><div class="wrap">
+<h2>What I Do</h2>
+<p class="lead">Work I can take on, from a single page to a full-stack build.</p>
+<div class="grid" id="serviceGrid"></div>
+<h3 style="margin:48px 0 8px">Career Interests</h3>
+<p class="lead">I'm open to freelance opportunities, collaborations and development work in these roles:</p>
+<div id="roles"></div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<h2>Projects</h2>
+<p class="lead">Edit the <code>PROJECTS</code> list at the top of the script to add, change or remove cards.</p>
+<div class="grid" id="projectGrid"></div>
+</div></section>
+
+<section id="education"><div class="wrap">
+<h2>Education</h2><p class="lead"></p>
+<div class="tl">
+<div class="card"><h3>Kirinyaga University</h3><p>Software Engineering. Currently Year 3.</p></div>
+<div class="card"><h3>Ringa Boys High School</h3><p>Completed high school. Grade: B.</p></div>
+<div class="card"><h3>Kadongo Success Academy</h3><p>Primary education.</p></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap">
+<h2>Contact Me</h2>
+<p class="lead">Have a project or an opportunity in mind? Send a message or reach out directly.</p>
+<div class="cgrid">
+<div>
+<p><strong>Email</strong><br><a href="mailto:aomondi645@gmail.com">aomondi645@gmail.com</a></p>
+<p><strong>Phone</strong><br><a href="tel:+254717578720">+254717578720</a></p>
+<p><strong>Location</strong><br>Kutus, Kirinyaga, Kenya</p>
+<ul class="social" data-social></ul>
+</div>
+<form id="cform" novalidate>
+<label for="n">Name</label><input id="n" name="name" autocomplete="name" required>
+<label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required>
+<label for="m">Message</label><textarea id="m" name="message" required></textarea>
+<button class="btn" type="submit">Send Message</button>
+<p class="note">No mail server is connected yet, so this opens a draft in your email app. Set FORM_ENDPOINT in the script to connect a service such as Formspree.</p>
+<p id="status" role="status"></p>
+</form>
+</div></div></section>
+</main>
+
+<footer><div class="wrap">
+<strong>AUSTINE SOFTWARE ENGINEER</strong>
+<p>Building ideas into digital experiences.</p>
+<ul class="social" data-social></ul>
+<ul class="flinks"><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#services">Services</a></li><li><a href="#projects">Projects</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li></ul>
+<p>&copy; 2026 Austine Omondi Otieno. All rights reserved.</p>
+</div></footer>
+
+<a class="wa" href="https://wa.me/qr/U6Y5QZFZYXR5P1" target="_blank" rel="noopener noreferrer" aria-label="Chat with me on WhatsApp" data-tip="Chat with me on WhatsApp">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.8.9c.3.1.5.2.5.3.1.2.1.8-.1 1.3z"/></svg>
+</a>
+
+<script>
+// ===== EDIT ME =====
+const CV_URL = "";        // e.g. "cv.pdf" once you host your CV
+const FORM_ENDPOINT = ""; // e.g. a Formspree URL
+const PROJECTS = [
+  {name:"WhatsApp Automation Bot",desc:"Placeholder: describe what the bot does and who it helps.",tech:["Node.js","WhatsApp"],image:"",github:"https://github.com/gaza51",demo:""},
+  {name:"E-commerce Website",desc:"Placeholder: describe the shop, its features and your role.",tech:["React","Supabase","Tailwind CSS"],image:"",github:"https://github.com/gaza51",demo:""},
+  {name:"Your Next Project",desc:"Placeholder: add a screenshot path in image and a live link in demo.",tech:["HTML","CSS","JavaScript"],image:"",github:"https://github.com/gaza51",demo:""}
+];
+const SOCIAL = [
+  ["GitHub","https://github.com/gaza51"],
+  ["LinkedIn","https://www.linkedin.com/in/austine-omondi-6896a9399"],
+  ["Instagram","https://www.instagram.com/simply_gaza"],
+  ["X","https://x.com/gaza07105"],
+  ["WhatsApp","https://wa.me/qr/U6Y5QZFZYXR5P1"],
+  ["Email","mailto:aomondi645@gmail.com"]
+];
+const SKILLS = {
+  "Programming Languages":["Java","JavaScript","Python","C++","PHP","SQL"],
+  "Web Development":["HTML5","CSS3","React.js","Node.js","Tailwind CSS"],
+  "Tools & Technologies":["Git","GitHub","Supabase","MySQL","VS Code","Netlify","Replit"]
+};
+const SERVICES = [
+  ["Frontend Web Development","Clean, fast interfaces built with HTML, CSS, JavaScript and React."],
+  ["Backend Development","Server logic and databases with Node.js, PHP, MySQL and Supabase."],
+  ["Full-Stack Development","Frontend and backend connected into one working product."],
+  ["Responsive Website Development","Sites that work on phones, tablets and desktops."],
+  ["E-commerce Website Development","Online shops with product pages and a simple checkout flow."],
+  ["Web Design","Layouts and visuals that are clear and easy to use."],
+  ["WhatsApp Automation / Bots","Automated WhatsApp replies and workflows."],
+  ["Freelance Web Development","Available for freelance projects and collaborations."]
+];
+const STRENGTHS = ["Problem Solving","Adaptability","Fast Learner","Teamwork","Creativity","Independent Work","Continuous Learning","Innovation"];
+const ROLES = ["Web Developer","Full-Stack Developer","Frontend Developer","Backend Developer","Freelance Developer"];
+// ===================
+
+const $ = s => document.querySelector(s);
+const esc = t => String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const ext = u => u.startsWith("http") ? ' target="_blank" rel="noopener noreferrer"' : "";
+
+document.querySelectorAll("[data-social]").forEach(ul=>{
+  ul.innerHTML = SOCIAL.map(([n,u])=>`<li><a href="${u}"${ext(u)} aria-label="${n}">${n}</a></li>`).join("");
+});
+$("#skillGrid").innerHTML = Object.entries(SKILLS).map(([g,list])=>
+  `<div class="card"><h3>${esc(g)}</h3><div style="margin-top:12px">${list.map(s=>`<span class="badge">${esc(s)}</span>`).join("")}</div></div>`).join("");
+$("#strengths").innerHTML = STRENGTHS.map(s=>`<span class="badge">${esc(s)}</span>`).join("");
+$("#roles").innerHTML = ROLES.map(s=>`<span class="badge">${esc(s)}</span>`).join("");
+$("#serviceGrid").innerHTML = SERVICES.map(([t,d])=>`<div class="card"><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join("");
+$("#projectGrid").innerHTML = PROJECTS.map(p=>`<article class="card">
+<div class="pimg">${p.image?`<img src="${esc(p.image)}" alt="Screenshot of ${esc(p.name)}" loading="lazy">`:"Screenshot coming soon"}</div>
+<h3>${esc(p.name)}</h3><p>${esc(p.desc)}</p>
+<div class="tags">${p.tech.map(t=>`<span>${esc(t)}</span>`).join("")}</div>
+<div class="acts">${p.github?`<a class="btn ghost sm" href="${p.github}"${ext(p.github)}>GitHub</a>`:""}${p.demo?`<a class="btn sm" href="${p.demo}"${ext(p.demo)}>Live Demo</a>`:""}</div></article>`).join("");
+
+const cv = $("#cv");
+if (CV_URL){cv.href=CV_URL;cv.setAttribute("download","");cv.removeAttribute("aria-disabled");cv.removeAttribute("title");}
+else cv.addEventListener("click",e=>{e.preventDefault();alert("CV not added yet. Set CV_URL in the script to your CV file.");});
+
+const b=$("#burger"),l=$("#links");
+b.addEventListener("click",()=>{const o=l.classList.toggle("open");b.setAttribute("aria-expanded",o);});
+l.addEventListener("click",e=>{if(e.target.tagName==="A"){l.classList.remove("open");b.setAttribute("aria-expanded","false");}});
+
+$("#cform").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const f=e.target,st=$("#status");
+  if(!f.checkValidity()){st.textContent="Please fill in your name, a valid email and a message.";return;}
+  const d=Object.fromEntries(new FormData(f));
+  if(FORM_ENDPOINT){
+    try{const r=await fetch(FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(d)});
+      st.textContent=r.ok?"Message sent. Thank you!":"Sending failed. Please email me directly.";if(r.ok)f.reset();}
+    catch{st.textContent="Sending failed. Please email me directly.";}
+  }else{
+    location.href=`mailto:aomondi645@gmail.com?subject=${encodeURIComponent("Portfolio message from "+d.name)}&body=${encodeURIComponent(d.message+"\n\nFrom: "+d.name+" ("+d.email+")")}`;
+    st.textContent="Your email app should open with a draft ready to send.";
+  }
+});
+</script>
+</body>
+</html>
