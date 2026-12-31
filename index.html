@@ -3,209 +3,421 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Austine Omondi Otieno | Web developer in Kenya</title>
-<meta name="description" content="Austine Omondi Otieno is a Software Engineering student at Kirinyaga University who builds websites, web apps and WhatsApp bots. Open to freelance work.">
-<meta property="og:title" content="Austine Omondi Otieno | Web developer in Kenya">
-<meta property="og:description" content="Websites, web apps and WhatsApp bots. Open to freelance work.">
+<title>Austine Omondi Otieno | Full-Stack Software Engineer in Kenya</title>
+<meta name="description" content="Austine Omondi Otieno is a Software Engineering student at Kirinyaga University building full-stack web apps, M-Pesa-integrated platforms, WhatsApp bots, and Python automation pipelines.">
+<meta name="theme-color" content="#0b5d4b">
+<meta property="og:title" content="Austine Omondi Otieno | Full-Stack Software Engineer">
+<meta property="og:description" content="Web apps, M-Pesa-integrated platforms, WhatsApp bots, and Python automation. Open to freelance work and engineering roles.">
 <meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f2f6f4;--surface:#fff;--ink:#0f211d;--mut:#50665f;--line:#d3e0da;--brand:#0b5d4b;--on-brand:#fff;--bubble:#d6f3de;--amber:#f2a81d;--band:#0e3a31;--on-band:#eef8f3;--band-mut:#a9c9bd}
-@media(prefers-color-scheme:dark){:root{--bg:#0a1412;--surface:#12211d;--ink:#e9f4ef;--mut:#9bb5ac;--line:#24382f;--brand:#5fd3ae;--on-brand:#06201a;--bubble:#14493a;--band:#0f2b24}}
+:root{
+  --bg:#f2f6f4;
+  --surface:#ffffff;
+  --ink:#0f211d;
+  --mut:#50665f;
+  --line:#d3e0da;
+  --brand:#0b5d4b;
+  --brand-hover:#084739;
+  --on-brand:#ffffff;
+  --bubble:#d6f3de;
+  --amber:#f2a81d;
+  --band:#0e3a31;
+  --on-band:#eef8f3;
+  --band-mut:#a9c9bd;
+  --header-bg:rgba(242,246,244,0.88);
+}
+@media(prefers-color-scheme:dark){
+  :root{
+    --bg:#0a1412;
+    --surface:#12211d;
+    --ink:#e9f4ef;
+    --mut:#9bb5ac;
+    --line:#24382f;
+    --brand:#5fd3ae;
+    --brand-hover:#7ae0bf;
+    --on-brand:#06201a;
+    --bubble:#14493a;
+    --band:#0f2b24;
+    --header-bg:rgba(10,20,18,0.88);
+  }
+}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif}
-h1,h2,h3{font-family:"Bricolage Grotesque",Figtree,system-ui,sans-serif;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
-h1{font-size:clamp(2.6rem,6.2vw,4.6rem);font-weight:800}
-h2{font-size:clamp(2rem,4.5vw,3rem);font-weight:800;margin-bottom:28px}
-h3{font-size:1.45rem;font-weight:600}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Bricolage Grotesque",Figtree,system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.5rem,5.8vw,4.4rem);font-weight:800}
+h2{font-size:clamp(1.9rem,4vw,2.8rem);font-weight:800;margin-bottom:28px}
+h3{font-size:1.5rem;font-weight:600}
 p{margin:0 0 14px}
 a{color:inherit;text-underline-offset:4px}
 :focus-visible{outline:3px solid var(--amber);outline-offset:3px}
 .wrap{max-width:1100px;margin:0 auto;padding:0 22px}
 section{padding:84px 0}
-header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+
+header{position:sticky;top:0;z-index:10;background:var(--header-bg);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 nav{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:66px}
-.logo{font:800 1.3rem "Bricolage Grotesque",sans-serif;text-decoration:none}
+.logo{font:800 1.25rem "Bricolage Grotesque",sans-serif;text-decoration:none;letter-spacing:-.02em}
 nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
-nav ul a{text-decoration:none;font-weight:500}
-nav ul a:hover{text-decoration:underline}
-.btn{display:inline-block;background:var(--brand);color:var(--on-brand);border:2px solid var(--brand);border-radius:8px;padding:11px 22px;font:600 1rem Figtree,sans-serif;text-decoration:none;cursor:pointer}
-.btn.line{background:none;color:var(--ink)}
+nav ul a{text-decoration:none;font-weight:500;font-size:.96rem;color:var(--mut);transition:color .2s}
+nav ul a:hover,nav ul a.active{color:var(--brand)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--brand);color:var(--on-brand);border:2px solid var(--brand);border-radius:8px;padding:11px 22px;font:600 1rem Figtree,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,border-color .2s,transform .15s}
+.btn:hover{background:var(--brand-hover);border-color:var(--brand-hover);transform:translateY(-1px)}
+.btn:disabled{opacity:.65;cursor:not-allowed;transform:none}
+.btn.line{background:none;color:var(--ink);border-color:var(--line)}
+.btn.line:hover{border-color:var(--brand);color:var(--brand);background:none}
 .row{display:flex;flex-wrap:wrap;gap:12px}
-.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;padding-top:64px;padding-bottom:80px}
-.hero .lead{font-size:1.2rem;color:var(--mut);max-width:44ch;margin:22px 0 30px}
-.chat{background:var(--surface);border:1px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(11,93,75,.45)}
+
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:.88rem;font-weight:600;color:var(--ink);margin-bottom:20px}
+.dot{width:8px;height:8px;border-radius:50%;background:#18a957;box-shadow:0 0 0 3px rgba(24,169,87,.2)}
+
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;padding-top:64px;padding-bottom:64px}
+.hero .lead{font-size:1.16rem;color:var(--mut);max-width:46ch;margin:20px 0 28px}
+
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:26px 0}
+.stat b{display:block;font:800 1.65rem "Bricolage Grotesque",sans-serif;line-height:1.1}
+.stat span{font-size:.92rem;color:var(--mut)}
+
+.chat{background:var(--surface);border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(11,93,75,.38)}
 .chat-top{display:flex;gap:12px;align-items:center;padding:14px 18px;background:var(--band);color:var(--on-band)}
-.av{width:42px;height:42px;border-radius:50%;background:var(--amber);color:#1d1400;display:grid;place-items:center;font:800 1.1rem "Bricolage Grotesque",sans-serif}
-.chat-top b{display:block;line-height:1.3}.chat-top small{color:var(--band-mut)}
-.log{height:300px;overflow-y:auto;padding:18px;display:flex;flex-direction:column;gap:10px}
-.msg{max-width:85%;padding:10px 14px;border-radius:16px 16px 16px 4px;background:var(--bg);font-size:.96rem;overflow-wrap:anywhere}
+.av{width:42px;height:42px;border-radius:50%;background:var(--amber);color:#1d1400;display:grid;place-items:center;font:800 1.1rem "Bricolage Grotesque",sans-serif;flex-shrink:0}
+.chat-top b{display:block;line-height:1.3}
+.chat-top small{color:var(--band-mut)}
+.log{height:290px;overflow-y:auto;padding:18px;display:flex;flex-direction:column;gap:10px}
+.msg{max-width:86%;padding:10px 14px;border-radius:16px 16px 16px 4px;background:var(--bg);font-size:.95rem;overflow-wrap:anywhere}
 .msg.me{align-self:flex-end;background:var(--bubble);border-radius:16px 16px 4px 16px}
 .asks{display:flex;flex-wrap:wrap;gap:8px;padding:14px 18px;border-top:1px solid var(--line)}
-.asks button{font:500 .9rem Figtree,sans-serif;color:var(--ink);background:none;border:1px solid var(--brand);border-radius:99px;padding:7px 13px;cursor:pointer}
-.asks button:hover{background:var(--bubble)}
-.project{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;margin-bottom:64px}
+.asks button{font:500 .88rem Figtree,sans-serif;color:var(--ink);background:none;border:1px solid var(--line);border-radius:99px;padding:7px 13px;cursor:pointer;transition:background .15s,border-color .15s}
+.asks button:hover{background:var(--bubble);border-color:var(--brand)}
+
+.section-intro{color:var(--mut);max-width:56ch;margin:-14px 0 42px}
+.project{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;margin-bottom:68px}
+.project:last-child{margin-bottom:0}
 .project:nth-child(even) .art{order:2}
+.tag{display:inline-block;font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--brand);margin-bottom:8px}
 .project p{color:var(--mut);max-width:48ch;margin-top:12px}
-.stack{font-size:.95rem;font-weight:600;color:var(--ink)!important}
-.art{height:300px;border-radius:18px;display:grid;place-items:center;overflow:hidden;padding:24px}
-.a1{background:#f2a81d}.a2{background:#1d2b6b}.a3{background:#0b5d4b}
-.sheet{width:190px;height:250px;background:#fff;border-radius:6px;padding:22px;transform:rotate(-4deg);box-shadow:0 18px 30px rgba(0,0,0,.2);position:relative}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:16px 0 22px}
+.chips li{font-size:.84rem;font-weight:600;padding:4px 11px;border-radius:6px;background:var(--surface);border:1px solid var(--line);color:var(--ink)}
+
+.art{height:300px;border-radius:18px;display:grid;place-items:center;overflow:hidden;padding:24px;transition:transform .25s ease}
+.project:hover .art{transform:translateY(-3px)}
+.a0{background:#0e3a31}.a1{background:#f2a81d}.a2{background:#1d2b6b}.a3{background:#0b5d4b}
+.sheet{width:190px;height:244px;background:#fff;border-radius:8px;padding:22px;transform:rotate(-4deg);box-shadow:0 18px 30px rgba(0,0,0,.2);position:relative}
 .sheet i{display:block;height:8px;border-radius:4px;background:#d8dedc;margin-bottom:12px}
 .sheet i:first-child{height:14px;width:60%;background:#17211f}
-.sheet svg{position:absolute;bottom:34px;right:20px;width:100px;fill:none;stroke:#1d4ed8;stroke-width:3;stroke-linecap:round}
+.sheet svg{position:absolute;bottom:32px;right:20px;width:100px;fill:none;stroke:#1d4ed8;stroke-width:3;stroke-linecap:round}
 .panel{width:min(100%,340px);background:#fff;color:#14201d;border-radius:14px;padding:18px;box-shadow:0 18px 30px rgba(0,0,0,.25)}
-.field{border:1px solid #cfd8d5;border-radius:8px;padding:10px 12px;margin-bottom:10px;font-size:.92rem;color:#55645f}
+.field{border:1px solid #cfd8d5;border-radius:8px;padding:10px 12px;margin-bottom:10px;font-size:.9rem;color:#55645f}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.two span{background:#17211f;color:#fff;border-radius:8px;padding:9px;text-align:center;font-weight:600;font-size:.9rem}
-.swap{display:flex;justify-content:space-between;font:800 2rem "Bricolage Grotesque",sans-serif;margin-bottom:14px}
+.two span{background:#17211f;color:#fff;border-radius:8px;padding:9px;text-align:center;font-weight:600;font-size:.88rem}
+.swap{display:flex;justify-content:space-between;font:800 1.9rem "Bricolage Grotesque",sans-serif;margin-bottom:14px}
+.campus-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font:700 .95rem "Bricolage Grotesque",sans-serif;color:#0e3a31}
+.campus-pills{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.campus-pills span{font-size:.76rem;font-weight:600;background:#e6f4ee;color:#0b5d4b;padding:4px 9px;border-radius:99px}
+.campus-card{background:#f5f8f7;border-radius:10px;padding:10px 12px;font-size:.84rem;color:#41544e}
+
 .band{background:var(--band);color:var(--on-band)}
 .now{display:grid;grid-template-columns:1fr 1fr;gap:48px}
 .now p{color:var(--band-mut);max-width:48ch}
+.mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.mini-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:16px}
+.mini-card b{display:block;margin-bottom:4px;font-size:.98rem}
+.mini-card span{font-size:.88rem;color:var(--band-mut)}
+
 dl{margin:0}
 .line-item{display:grid;grid-template-columns:240px 1fr;gap:20px;padding:20px 0;border-top:1px solid var(--line)}
-dt{font-weight:600}dd{margin:0;color:var(--mut)}
+.line-item:last-child{border-bottom:1px solid var(--line)}
+dt{font-weight:700}
+dd{margin:0;color:var(--mut)}
+
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:56px}
 .cols h2{font-size:2rem}
 .services{list-style:none;padding:0;margin:0}
 .services li{padding:16px 0;border-top:1px solid var(--line)}
-.services span{display:block;color:var(--mut)}
+.services li:last-child{border-bottom:1px solid var(--line)}
+.services span{display:block;color:var(--mut);font-size:.96rem;margin-top:3px}
+
 .path{list-style:none;margin:0;padding:0 0 0 26px;border-left:3px solid var(--brand)}
-.path li{position:relative;margin-bottom:30px}
+.path li{position:relative;margin-bottom:28px}
 .path li::before{content:"";position:absolute;left:-35px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--amber)}
-.path span{display:block;color:var(--mut)}
-label{display:block;font-weight:600;margin-bottom:6px}
-input,textarea{width:100%;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px;margin-bottom:16px}
+.path span{display:block;color:var(--mut);margin-top:4px}
+
+label{display:block;font-weight:600;margin-bottom:6px;font-size:.95rem}
+input,textarea{width:100%;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px;margin-bottom:16px;transition:border-color .15s}
+input:focus,textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(11,93,75,.15)}
 textarea{min-height:140px;resize:vertical}
-#status{margin-top:12px;color:var(--mut)}
-.direct a{display:block;font-size:1.2rem;font-weight:600;margin-bottom:8px;overflow-wrap:anywhere}
+#status{margin-top:12px;font-size:.95rem;color:var(--mut)}
+.direct a{display:block;font-size:1.15rem;font-weight:600;margin-bottom:8px;overflow-wrap:anywhere;text-decoration:none}
+.direct a:hover{text-decoration:underline;color:var(--brand)}
 .social{display:flex;flex-wrap:wrap;gap:18px;list-style:none;padding:0;margin:24px 0 0}
-footer{border-top:1px solid var(--line);padding:30px 0 96px;color:var(--mut)}
-.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:6;width:54px;height:54px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.social a{font-size:1rem;font-weight:600;color:var(--mut)}
+
+footer{border-top:1px solid var(--line);padding:30px 0 96px;color:var(--mut);font-size:.94rem}
+.foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:10;width:54px;height:54px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.28);transition:transform .2s}
+.wa:hover{transform:scale(1.06)}
 .wa svg{width:28px;height:28px;fill:#fff}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease}
+.reveal.in{opacity:1;transform:none}
+
 @media(max-width:820px){
- .hero,.project,.now,.cols{grid-template-columns:1fr;gap:32px}
- .project:nth-child(even) .art{order:0}
- .line-item{grid-template-columns:1fr;gap:4px}
- section{padding:60px 0}.hero{padding-top:40px}
- nav{flex-wrap:wrap}nav.wrap{padding-top:10px;padding-bottom:10px}nav ul{width:100%;gap:20px;font-size:.95rem}
- html{scroll-padding-top:110px}
+  .hero,.project,.now,.cols,.mini-grid{grid-template-columns:1fr;gap:28px}
+  .stats{grid-template-columns:1fr;gap:16px}
+  .project:nth-child(even) .art{order:0}
+  .line-item{grid-template-columns:1fr;gap:4px}
+  section{padding:60px 0}
+  .hero{padding-top:40px;padding-bottom:48px}
+  nav{flex-wrap:wrap}
+  nav.wrap{padding-top:10px;padding-bottom:10px}
+  nav ul{width:100%;gap:20px;font-size:.95rem}
+  html{scroll-padding-top:110px}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+}
 </style>
 </head>
 <body>
-<header><nav class="wrap" aria-label="Main">
-<a class="logo" href="#top">Austine Omondi</a>
-<ul><li><a href="#work">Work</a></li><li><a href="#skills">Skills</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
-</nav></header>
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="logo" href="#top">Austine Omondi</a>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
 
 <main id="top">
-<div class="wrap hero">
- <div>
-  <h1>I build web apps that people in Kenya can use.</h1>
-  <p class="lead">I'm Austine Omondi Otieno, a third-year Software Engineering student and web developer. I make websites, web apps and WhatsApp bots.</p>
-  <div class="row"><a class="btn" href="#work">See my work</a><a class="btn line" href="#contact">Hire me</a><a class="btn line" id="cv" hidden>Download CV</a></div>
- </div>
- <div class="chat">
-  <div class="chat-top"><div class="av" aria-hidden="true">A</div><div><b>Ask about Austine</b><small>Automated quick answers</small></div></div>
-  <div class="log" id="log" aria-live="polite"><div class="msg">Hi! Tap a question below and I'll answer it.</div></div>
-  <div class="asks" id="asks"></div>
- </div>
-</div>
+  <div class="wrap hero">
+    <div>
+      <div class="badge"><span class="dot" aria-hidden="true"></span>Available for freelance &amp; engineering roles</div>
+      <h1>I build web apps that people in Kenya actually use.</h1>
+      <p class="lead">I'm Austine Omondi Otieno, a full-stack Software Engineering student at Kirinyaga University. I ship production web apps, M-Pesa-integrated platforms, WhatsApp bots, and Python automation tools.</p>
+      <div class="row">
+        <a class="btn" href="#work">See my work</a>
+        <a class="btn line" href="#contact">Hire me</a>
+        <a class="btn line" id="cv" hidden>Download CV</a>
+      </div>
+    </div>
+    <div class="chat">
+      <div class="chat-top">
+        <div class="av" aria-hidden="true">A</div>
+        <div><b>Ask about Austine</b><small>Automated quick answers</small></div>
+      </div>
+      <div class="log" id="log" aria-live="polite">
+        <div class="msg">Hi! Tap a question below and I'll answer it right away.</div>
+      </div>
+      <div class="asks" id="asks"></div>
+    </div>
+  </div>
 
-<section id="work"><div class="wrap">
- <h2>Selected work</h2>
- <article class="project">
-  <div class="art a1" aria-hidden="true"><div class="sheet"><i></i><i></i><i></i><i style="width:80%"></i><i></i><i style="width:45%"></i><svg viewBox="0 0 100 40"><path d="M4 30C20 2 28 4 26 20s10 14 20-2 8 16 20 8 14-10 30-8"/></svg></div></div>
-  <div><h3>GazaDev PDF</h3><p>Edit, sign, annotate, merge, split, compress and convert PDFs in the browser. A clean download is paid for with M-Pesa.</p><p class="stack">React, Node.js, Neon, Paylor</p>
-  <div class="row"><a class="btn" href="https://cvgenius-web.onrender.com/" target="_blank" rel="noopener">Visit site</a><a class="btn line" href="https://github.com/Austine2-tech/cvgeniusai" target="_blank" rel="noopener">View code</a></div></div>
- </article>
- <article class="project">
-  <div class="art a2" aria-hidden="true"><div class="panel"><div class="swap"><span>Crypto</span><span>⇄</span><span>KES</span></div><div class="field">Choose a coin and network</div><div class="field">Payout to M-Pesa or I&amp;M Bank</div></div></div>
-  <div><h3>GazaP2Psells</h3><p>A non-custodial, peer-to-peer crypto to Kenya shilling exchange, with live rates, M-Pesa and bank payouts, and an admin desk for managing orders.</p><p class="stack">HTML, CSS, JavaScript, Supabase</p>
-  <div class="row"><a class="btn line" href="https://github.com/Austine2-tech/GazaP2Psells" target="_blank" rel="noopener">View code</a></div></div>
- </article>
- <article class="project">
-  <div class="art a3" aria-hidden="true"><div class="panel"><div class="field">Paste a TikTok link</div><div class="two"><span>Standard</span><span>HD</span></div></div></div>
-  <div><h3>ViralSave</h3><p>Saves TikTok videos without the watermark, in standard or HD, for content you own or have permission to use.</p><p class="stack">React, Vite, Express, Vercel</p>
-  <div class="row"><a class="btn" href="https://tik-tok-save.vercel.app/" target="_blank" rel="noopener">Visit site</a><a class="btn line" href="https://github.com/Austine2-tech/viralsave" target="_blank" rel="noopener">View code</a></div></div>
- </article>
-</div></section>
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><b>4+ Shipped</b><span>Full-stack web apps &amp; platforms</span></div>
+      <div class="stat"><b>M-Pesa &amp; Paylor</b><span>Local payment &amp; checkout flows</span></div>
+      <div class="stat"><b>Full-Stack + Python</b><span>From React UIs to FastAPI pipelines</span></div>
+    </div>
+  </div>
 
-<section class="band"><div class="wrap now">
- <h2>What I'm building now</h2>
- <div><p>Automated WhatsApp bots and e-commerce websites, while growing my full-stack skills.</p><p>I'm open to freelance projects, collaborations and roles in frontend, backend or full-stack development.</p></div>
-</div></section>
+  <section id="work">
+    <div class="wrap">
+      <h2>Selected work</h2>
+      <p class="section-intro">Production projects spanning campus platforms, browser-based document tools, peer-to-peer finance, and media utilities.</p>
 
-<section id="skills"><div class="wrap">
- <h2>Skills</h2>
- <dl>
-  <div class="line-item"><dt>Languages</dt><dd>JavaScript, Java, Python, C++, PHP, SQL</dd></div>
-  <div class="line-item"><dt>Web</dt><dd>HTML5, CSS3, React, Node.js, Tailwind CSS</dd></div>
-  <div class="line-item"><dt>Tools and platforms</dt><dd>Git, GitHub, Supabase, Neon, MySQL, VS Code, Vercel, Netlify, Replit</dd></div>
-  <div class="line-item"><dt>How I work</dt><dd>I solve problems, learn fast, adapt, and work well alone or in a team.</dd></div>
- </dl>
-</div></section>
+      <article class="project reveal">
+        <div class="art a0" aria-hidden="true">
+          <div class="panel">
+            <div class="campus-head"><span>KYU CONNECT</span><span>Kirinyaga Univ.</span></div>
+            <div class="campus-pills"><span>Feed</span><span>Marketplace</span><span>Jobs</span><span>Lost &amp; Found</span></div>
+            <div class="campus-card">Verified campus directory, anonymous confessions, events, and a full admin console.</div>
+          </div>
+        </div>
+        <div>
+          <span class="tag">Campus Platform</span>
+          <h3>KYU CONNECT</h3>
+          <p>A full-stack campus community platform for Kirinyaga University featuring a social feed, student directory, marketplace, events, job board, lost &amp; found, anonymous confessions, OTP/SMTP verification, and an admin console.</p>
+          <ul class="chips"><li>Vite</li><li>Supabase</li><li>ImageKit</li><li>Paylor</li><li>Vercel</li></ul>
+          <div class="row">
+            <a class="btn" href="https://kyuconnect.vercel.app/" target="_blank" rel="noopener">Visit site</a>
+          </div>
+        </div>
+      </article>
 
-<section id="about"><div class="wrap cols">
- <div><h2>What I can do for you</h2>
-  <ul class="services">
-   <li><b>Websites that fit any screen</b><span>Design and frontend for phones, tablets and desktops.</span></li>
-   <li><b>Online shops</b><span>Product pages and a simple checkout.</span></li>
-   <li><b>Full-stack apps</b><span>Server logic and databases connected to the interface.</span></li>
-   <li><b>WhatsApp automation</b><span>Automatic replies and workflows.</span></li>
-  </ul></div>
- <div><h2>Education</h2>
-  <ul class="path">
-   <li><h3>Kirinyaga University</h3><span>Software Engineering, currently Year 3</span></li>
-   <li><h3>Ringa Boys High School</h3><span>Completed high school, grade B</span></li>
-   <li><h3>Kadongo Success Academy</h3><span>Primary education</span></li>
-  </ul></div>
-</div></section>
+      <article class="project reveal">
+        <div class="art a1" aria-hidden="true">
+          <div class="sheet"><i></i><i></i><i></i><i style="width:80%"></i><i></i><i style="width:45%"></i><svg viewBox="0 0 100 40"><path d="M4 30C20 2 28 4 26 20s10 14 20-2 8 16 20 8 14-10 30-8"/></svg></div>
+        </div>
+        <div>
+          <span class="tag">SaaS &amp; Utilities</span>
+          <h3>GazaDev PDF</h3>
+          <p>Edit, sign, annotate, merge, split, compress, and convert PDFs directly in the browser, paired with AI CV review and instant M-Pesa-powered clean downloads.</p>
+          <ul class="chips"><li>React</li><li>Node.js</li><li>Neon</li><li>Paylor</li><li>Render</li></ul>
+          <div class="row">
+            <a class="btn" href="https://cvgenius-web.onrender.com/" target="_blank" rel="noopener">Visit site</a>
+            <a class="btn line" href="https://github.com/Austine2-tech/cvgeniusai" target="_blank" rel="noopener">View code</a>
+          </div>
+        </div>
+      </article>
 
-<section id="contact"><div class="wrap cols">
- <div class="direct"><h2>Let's talk</h2><p>Tell me what you need built.</p>
-  <a href="mailto:aomondi645@gmail.com">aomondi645@gmail.com</a>
-  <a href="tel:+254717578720">+254 717 578 720</a>
-  <p>Kutus, Kirinyaga, Kenya</p>
-  <ul class="social">
-   <li><a href="https://github.com/gaza51" target="_blank" rel="noopener">GitHub</a></li>
-   <li><a href="https://www.linkedin.com/in/austine-omondi-6896a9399" target="_blank" rel="noopener">LinkedIn</a></li>
-   <li><a href="https://www.instagram.com/simply_gaza" target="_blank" rel="noopener">Instagram</a></li>
-   <li><a href="https://x.com/gaza07105" target="_blank" rel="noopener">X</a></li>
-  </ul>
- </div>
- <form id="form">
-  <label for="n">Name</label><input id="n" name="name" autocomplete="name" required>
-  <label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required>
-  <label for="m">Message</label><textarea id="m" name="message" required></textarea>
-  <button class="btn" id="send">Write email</button>
-  <p id="status" role="status"></p>
- </form>
-</div></section>
+      <article class="project reveal">
+        <div class="art a2" aria-hidden="true">
+          <div class="panel">
+            <div class="swap"><span>Crypto</span><span>⇄</span><span>KES</span></div>
+            <div class="field">Choose coin &amp; network (USDT, BTC, USDC)</div>
+            <div class="field">Payout to M-Pesa or I&amp;M Bank</div>
+          </div>
+        </div>
+        <div>
+          <span class="tag">Fintech</span>
+          <h3>GazaP2Psells</h3>
+          <p>A non-custodial, peer-to-peer crypto-to-KES exchange featuring live rate calculation, order references, proof-of-payment uploads, M-Pesa and bank payouts, and an admin desk for managing orders.</p>
+          <ul class="chips"><li>HTML &amp; CSS</li><li>JavaScript</li><li>Supabase</li><li>Netlify</li></ul>
+          <div class="row">
+            <a class="btn line" href="https://github.com/Austine2-tech/GazaP2Psells" target="_blank" rel="noopener">View code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="art a3" aria-hidden="true">
+          <div class="panel">
+            <div class="field">Paste a TikTok link</div>
+            <div class="two"><span>Standard</span><span>HD</span></div>
+          </div>
+        </div>
+        <div>
+          <span class="tag">Web Utility</span>
+          <h3>ViralSave</h3>
+          <p>A fast serverless web tool that saves watermark-free TikTok videos in standard or HD for content you own or have permission to use, migrated to Vercel serverless functions for reliable uptime.</p>
+          <ul class="chips"><li>React</li><li>Vite</li><li>Express</li><li>Vercel Functions</li></ul>
+          <div class="row">
+            <a class="btn" href="https://tik-tok-save.vercel.app/" target="_blank" rel="noopener">Visit site</a>
+            <a class="btn line" href="https://github.com/Austine2-tech/viralsave" target="_blank" rel="noopener">View code</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap now">
+      <div>
+        <h2>Beyond web apps</h2>
+        <p>Alongside client websites and full-stack platforms, I build automation scripts and backend workflows that eliminate repetitive manual work.</p>
+      </div>
+      <div class="mini-grid">
+        <div class="mini-card">
+          <b>WhatsApp Bots</b>
+          <span>Automated replies, customer intake, and order status workflows.</span>
+        </div>
+        <div class="mini-card">
+          <b>Python &amp; FastAPI Pipelines</b>
+          <span>Formula-driven Excel generation (openpyxl) and web automation.</span>
+        </div>
+        <div class="mini-card">
+          <b>CAD Automation</b>
+          <span>Parametric 2D DXF and 3D models using ezdxf and CadQuery.</span>
+        </div>
+        <div class="mini-card">
+          <b>E-Commerce &amp; Admin Desks</b>
+          <span>Storefronts, inventory management, and M-Pesa checkout flows.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <dl>
+        <div class="line-item"><dt>Languages</dt><dd>JavaScript (ES6+), Python, SQL, Java, C++, PHP</dd></div>
+        <div class="line-item"><dt>Frontend &amp; Mobile-First UI</dt><dd>HTML5, CSS3, React, Vite, Tailwind CSS, Responsive Design</dd></div>
+        <div class="line-item"><dt>Backend &amp; APIs</dt><dd>Node.js, Express, FastAPI, Serverless Functions, REST APIs, SMTP &amp; OTP</dd></div>
+        <div class="line-item"><dt>Data, Payments &amp; Cloud</dt><dd>Supabase, Neon (PostgreSQL), MySQL, Paylor / M-Pesa, ImageKit, Vercel, Render, Netlify</dd></div>
+        <div class="line-item"><dt>Automation &amp; Workflow</dt><dd>Git &amp; GitHub, VS Code, PowerShell, openpyxl, ezdxf, CadQuery, Technical SEO</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="about"><div class="wrap">
+      <div>
+        <h2>What I can do for you</h2>
+        <ul class="services">
+          <li><b>Responsive Websites</b><span>Fast, clean interfaces built to work on phones, tablets, and desktops.</span></li>
+          <li><b>Online Shops &amp; Payments</b><span>Product catalogs, simple checkout flows, and M-Pesa / Paylor integration.</span></li>
+          <li><b>Full-Stack Web Apps</b><span>Authentication, databases, admin dashboards, and deployment from start to finish.</span></li>
+          <li><b>Bots &amp; Process Automation</b><span>WhatsApp workflows and Python scripts that save hours every week.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap cols">
+      <div class="direct">
+        <h2>Let's talk</h2>
+        <p>Have a website, web app, bot, or automation task in mind? Send a message or reach out directly.</p>
+        <p style="margin-top:8px;color:var(--mut)">Kutus, Kirinyaga, Kenya</p>
+        <ul class="social">
+          <li><a href="https://github.com/Austine2-tech" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/austine-omondi-6896a9399" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/simply_gaza" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://x.com/gaza07105" target="_blank" rel="noopener">X</a></li>
+        </ul>
+      </div>
+      <form id="form">
+        <label for="n">Name</label>
+        <input id="n" name="name" autocomplete="name" placeholder="Your name" required>
+        <label for="e">Email</label>
+        <input id="e" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+        <label for="m">Message</label>
+        <textarea id="m" name="message" placeholder="Tell me about your project, timeline, or role..." required></textarea>
+        <button class="btn" id="send" type="submit">Send message</button>
+        <p id="status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
 </main>
 
-<footer><div class="wrap">© 2026 Austine Omondi Otieno</div></footer>
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 Austine Omondi Otieno</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
 
-<a class="wa" href="https://wa.me/qr/U6Y5QZFZYXR5P1" target="_blank" rel="noopener" aria-label="Chat with me on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.8.9c.3.1.5.2.5.3.1.2.1.8-.1 1.3z"/></svg></a>
+<a class="wa" href="https://wa.me/254717578720" target="_blank" rel="noopener" aria-label="Chat with me on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.8.9c.3.1.5.2.5.3.1.2.1.8-.1 1.3z"/></svg>
+</a>
 
 <script>
-const CV_URL = "";        // e.g. "cv.pdf" — the CV button appears once set
-const FORM_ENDPOINT = "https://formspree.io/f/xwlbzrrr"; // your backend or Formspree URL — the form then sends directly
+const CV_URL = ""; // e.g. "cv.pdf" — the Download CV button appears once set
+const FORM_ENDPOINT = "https://formspree.io/f/xwlbzrrr";
 
 const $ = s => document.querySelector(s);
-if (CV_URL) { const c = $("#cv"); c.href = CV_URL; c.download = ""; c.hidden = false; }
+if (CV_URL) {
+  const c = $("#cv");
+  c.href = CV_URL;
+  c.download = "";
+  c.hidden = false;
+}
 
 const QA = [
-  ["What have you built?", "GazaDev PDF, GazaP2Psells and ViralSave. Scroll down to Selected work to see them."],
-  ["Do you take freelance work?", "Yes. Websites, online shops, full-stack apps and WhatsApp bots."],
-  ["What's your stack?", "JavaScript, React and Node.js, with Supabase, Neon or MySQL for data."],
-  ["How do I reach you?", "Email aomondi645@gmail.com, or tap the green WhatsApp button."]
+  ["What have you built?", "KYU CONNECT, GazaDev PDF, GazaP2Psells, and ViralSave — scroll to Selected work to explore them."],
+  ["Do you take freelance work?", "Yes! I build websites, online shops, full-stack apps, WhatsApp bots, and Python automation tools."],
+  ["What's your main stack?", "JavaScript, React, Vite, Node.js, and FastAPI, paired with Supabase, Neon, or MySQL."],
+  ["How do I reach you?", "Email aomondi645@gmail.com, use the contact form below, or tap the WhatsApp button."]
 ];
 const log = $("#log");
 function say(text, me) {
@@ -217,12 +429,15 @@ function say(text, me) {
 }
 QA.forEach(([q, a]) => {
   const b = document.createElement("button");
-  b.type = "button"; b.textContent = q;
+  b.type = "button";
+  b.textContent = q;
   b.onclick = () => { say(q, true); say(a); };
   $("#asks").append(b);
 });
 
-if (FORM_ENDPOINT) $("#send").textContent = "Send message";
+const sendBtn = $("#send");
+if (!FORM_ENDPOINT) sendBtn.textContent = "Write email";
+
 $("#form").addEventListener("submit", async e => {
   e.preventDefault();
   const f = e.target, st = $("#status"), d = Object.fromEntries(new FormData(f));
@@ -231,12 +446,40 @@ $("#form").addEventListener("submit", async e => {
     st.textContent = "Your email app should open with a draft. Press send there.";
     return;
   }
+  sendBtn.disabled = true;
+  sendBtn.textContent = "Sending...";
+  st.textContent = "";
   try {
-    const r = await fetch(FORM_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(d) });
-    if (!r.ok) throw 0;
-    f.reset(); st.textContent = "Message sent. Thank you!";
-  } catch { st.textContent = "That didn't send. Please email me directly."; }
+    const r = await fetch(FORM_ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify(d)
+    });
+    if (!r.ok) throw new Error("Failed");
+    f.reset();
+    st.textContent = "Message sent. Thank you! I'll reply soon.";
+  } catch {
+    st.textContent = "That didn't send. Please email me directly at aomondi645@gmail.com.";
+  } finally {
+    sendBtn.disabled = false;
+    sendBtn.textContent = "Send message";
+  }
 });
+
+// Subtle scroll-reveal
+if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(en => {
+      if (en.isIntersecting) {
+        en.target.classList.add("in");
+        io.unobserve(en.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+} else {
+  document.querySelectorAll(".reveal").forEach(el => el.classList.add("in"));
+}
 </script>
 </body>
 </html>
